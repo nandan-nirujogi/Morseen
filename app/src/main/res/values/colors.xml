@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="background">#F5F0EA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_dim">#EDEBE6</color>
+
+    <!-- Primary dark (for active tab, translate button) -->
+    <color name="dark_primary">#2E2B27</color>
+    <color name="dark_primary_text">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#2E2B27</color>
+    <color name="text_hint">#B0ADA8</color>
+    <color name="tab_inactive_text">#8A8681</color>
+
+    <!-- Button backgrounds -->
+    <color name="button_bg">#FFFFFF</color>
+    <color name="button_border">#D6D2CC</color>
+</resources>

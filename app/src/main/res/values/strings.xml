@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Morseen</string>
+    <string name="tab_morse_to_text">Morse to Text</string>
+    <string name="tab_text_to_morse">Text to Morse</string>
+    <string name="hint_morse">start typing here…</string>
+    <string name="hint_text">start typing here…</string>
+    <string name="btn_dot">•</string>
+    <string name="btn_dash">—</string>
+    <string name="btn_clear">⌫</string>
+    <string name="btn_letter_space">Letter space</string>
+    <string name="btn_word_space">Word space</string>
+    <string name="btn_translate">TRANSLATE</string>
+</resources>
